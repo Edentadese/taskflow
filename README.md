@@ -1,36 +1,127 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TaskFlow – Project Management Dashboard
 
-## Getting Started
+A modern and responsive project management application built with **Next.js, React, TypeScript, and CSS**. TaskFlow helps users organize projects, manage tasks, track progress, and monitor activities through a clean dashboard.
 
-First, run the development server:
+## 🚀 Live Demo
+
+[Visit TaskFlow](https://taskflow-mu-dun.vercel.app/)
+
+## 📸 Screenshots
+
+*Screenshots coming soon.*
+
+## ✨ Features
+
+- **Dashboard:** Overview of projects, tasks, and productivity.
+- **Project Management:** Create, edit, delete, and track projects.
+- **Task Management:** Create, update, delete, and organize tasks.
+- **Task Priorities:** Assign High, Medium, and Low priorities.
+- **Task Filtering:** Filter tasks by status and priority.
+- **Calendar:** View tasks and their due dates.
+- **Team Management:** Add, edit, search, and manage team members.
+- **Notifications:** Receive updates about project and task activities.
+- **Dark Mode:** Switch between light and dark themes.
+- **Settings:** Customize workspace, profile, and notification preferences.
+- **Local Storage:** Persist application data in the browser.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js 16 | React framework |
+| React | User interface |
+| TypeScript | Type safety |
+| CSS | Styling and responsive design |
+| React Context API | State management |
+| Lucide React | Icons |
+| Local Storage | Browser-based data persistence |
+| Vercel | Deployment |
+
+## 💻 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Edentadese/taskflow.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd taskflow
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. Open your browser:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Production Build
 
-## Learn More
+To create an optimized production build:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📁 Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```text
+taskflow/
+├── public/
+├── src/
+│   ├── app/
+│   ├── components/
+│   │   ├── dashboard/
+│   │   ├── layout/
+│   │   └── tasks/
+│   ├── context/
+│   ├── data/
+│   └── types/
+├── package.json
+└── README.md
+```
 
-## Deploy on Vercel
+## 🌐 Links
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Live Demo:** https://taskflow-mu-dun.vercel.app/
+- **GitHub Repository:** https://github.com/Edentadese/taskflow
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📌 Future Improvements
+
+- User authentication
+- Backend API integration
+- Database integration
+- Real-time collaboration
+- Advanced analytics
+
+## 👨‍💻 Author
+
+**Eden Taddese**
+
+Software Engineering Graduate | Frontend Developer | Full-Stack Developer | Graphics Designer
+
+---
+
+Built with ❤️ using Next.js and TypeScript.
