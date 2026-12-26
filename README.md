@@ -6,9 +6,21 @@ A modern and responsive project management application built with **Next.js, Rea
 
 [Visit TaskFlow](https://taskflow-mu-dun.vercel.app/)
 
+
 ## 📸 Screenshots
 
-*Screenshots coming soon.*
+### Dashboard
+![TaskFlow Dashboard](./screenshots/dashboard.jpg)
+
+### Projects
+![TaskFlow Projects](./screenshots/projects.jpg)
+
+### My Tasks
+![TaskFlow Tasks](./screenshots/tasks.jpg)
+
+### Calendar
+![TaskFlow Calendar](./screenshots/calendar.jpg)
+
 
 ## ✨ Features
 
